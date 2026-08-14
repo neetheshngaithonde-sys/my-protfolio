@@ -2,7 +2,7 @@
 
 Modern, responsive personal developer portfolio website built using **React**, **Vite**, **React Router**, and **Vanilla CSS**.
 
-Live Demo: [https://my-protfolio-chi-three.vercel.app](https://my-protfolio-chi-three.vercel.app)
+Live Demo: https://my-protfolio-slga.vercel.app/
 
 ---
 
