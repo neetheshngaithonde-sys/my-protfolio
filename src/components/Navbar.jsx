@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Code2, Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
 import "./Navbar.css";
 
 function Navbar() {
@@ -32,13 +32,11 @@ function Navbar() {
     <header className={`navbar-header ${isScrolled ? "scrolled" : ""}`}>
       <div className="container navbar-container">
         <Link to="/" className="navbar-logo" onClick={() => setMobileMenuOpen(false)}>
-          <div className="logo-icon-box">
-            <Code2 className="logo-icon" size={20} />
-          </div>
-          <span className="logo-text">Neethesh<span className="logo-accent">.dev</span></span>
+          <span className="logo-badge">NG</span>
+          <span className="logo-text">Neethesh Gaitonde</span>
         </Link>
 
-        {/* Desktop Navigation */}
+        {/* Desktop Nav */}
         <nav className="desktop-nav">
           <ul className="nav-links">
             {navLinks.map((link) => (
@@ -55,22 +53,21 @@ function Navbar() {
         </nav>
 
         <div className="navbar-actions">
-          <Link to="/contact" className="btn btn-primary nav-cta">
-            <span>Hire Me</span>
-            <ArrowUpRight size={16} />
+          <Link to="/contact" className="btn btn-outline nav-cta">
+            <span>Contact</span>
+            <ArrowUpRight size={15} />
           </Link>
 
-          {/* Mobile Toggle Button */}
           <button
             className="mobile-toggle"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
 
-        {/* Mobile Navigation Drawer */}
+        {/* Mobile Menu */}
         <div className={`mobile-nav-drawer ${mobileMenuOpen ? "open" : ""}`}>
           <ul className="mobile-nav-links">
             {navLinks.map((link) => (
@@ -90,7 +87,7 @@ function Navbar() {
                 className="btn btn-primary width-full"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                <span>Hire Me</span>
+                <span>Get in touch</span>
                 <ArrowUpRight size={16} />
               </Link>
             </li>

@@ -1,44 +1,38 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Github, Linkedin, Mail, MapPin, Code, Terminal, Server, Database } from "lucide-react";
-import About from "./About";
-import Skills from "./Skills";
-import Project from "./Project";
-import Experience from "../components/Experience";
-import Certifications from "../components/Certifications";
-import Contact from "./Contact";
+import { ArrowRight, Github, Linkedin, Mail, MapPin, Terminal } from "lucide-react";
 import "./Home.css";
 
 function Home() {
   return (
     <div className="home-page-wrapper">
-      {/* Hero Section */}
+      {/* Hero / Home Only Section */}
       <section className="hero-section">
         <div className="container hero-container">
           <div className="hero-content animate-fade-in">
             <div className="status-badge">
-              <span className="pulse-dot"></span>
-              <span>Open to Full Stack Engineering Roles</span>
+              <span className="status-indicator">●</span>
+              <span>Available for Full Stack Opportunities</span>
             </div>
 
             <h1 className="hero-title">
-              Hi, I'm <span className="hero-highlight">Neethesh N Gaitonde</span>
+              Neethesh N Gaitonde
             </h1>
 
             <h2 className="hero-subtitle">
-              Full Stack Developer | MSc Student at Jain University
+              Full Stack Software Developer & MSc Student at Jain University
             </h2>
 
             <p className="hero-description">
-              Motivated software engineer with experience building web applications using <strong>React.js, Node.js, Express.js, FastAPI, Python, TypeScript, MongoDB,</strong> and <strong>MySQL</strong>. Former Full Stack Intern at <strong>Xtin Capital</strong>.
+              Software engineer specializing in building full-stack applications with <strong>React.js, TypeScript, Node.js, Express, Python (FastAPI), MongoDB,</strong> and <strong>MySQL</strong>. Former Full Stack Developer Intern at <strong>Xtin Capital</strong>.
             </p>
 
             <div className="hero-actions">
               <Link to="/project" className="btn btn-primary">
-                <span>View My Work</span>
-                <ArrowRight size={18} />
+                <span>View Projects</span>
+                <ArrowRight size={17} />
               </Link>
               <Link to="/contact" className="btn btn-outline">
-                <span>Get In Touch</span>
+                <span>Contact Me</span>
               </Link>
             </div>
 
@@ -80,7 +74,7 @@ function Home() {
             </div>
           </div>
 
-          {/* Interactive Code Window */}
+          {/* Clean Terminal Showcase */}
           <div className="hero-visual">
             <div className="code-window glass-card">
               <div className="window-header">
@@ -91,55 +85,32 @@ function Home() {
                 </div>
                 <div className="window-title">
                   <Terminal size={14} />
-                  <span>NeetheshResume.json</span>
+                  <span>developer.ts</span>
                 </div>
               </div>
 
               <div className="window-body">
                 <pre className="code-block">
                   <code>
-                    <span className="keyword">const</span> <span className="variable">developer</span> = &#123;<br/>
-                    &nbsp;&nbsp;<span className="property">name</span>: <span className="string">'Neethesh N Gaitonde'</span>,<br/>
-                    &nbsp;&nbsp;<span className="property">education</span>: <span className="string">'MSc Full Stack Dev (CGPA 8.37)'</span>,<br/>
-                    &nbsp;&nbsp;<span className="property">recentRole</span>: <span className="string">'Full Stack Intern @ Xtin Capital'</span>,<br/>
-                    &nbsp;&nbsp;<span className="property">techStack</span>: [<br/>
-                    &nbsp;&nbsp;&nbsp;&nbsp;<span className="string">'React'</span>, <span className="string">'TypeScript'</span>, <span className="string">'Node.js'</span>,<br/>
-                    &nbsp;&nbsp;&nbsp;&nbsp;<span className="string">'FastAPI'</span>, <span className="string">'MongoDB'</span>, <span className="string">'Supabase'</span><br/>
-                    &nbsp;&nbsp;],<br/>
-                    &nbsp;&nbsp;<span className="property">location</span>: <span className="string">'Bengaluru, India'</span><br/>
-                    &#125;;<br/><br/>
-                    <span className="comment">// AI & RAG document processing + E-Commerce solutions</span><br/>
-                    <span className="function">console</span>.<span className="method">log</span>(<span className="string">"Ready to create impact!"</span>);
+                    <span className="keyword">interface</span> <span className="type">Developer</span> &#123;<br/>
+                    &nbsp;&nbsp;<span className="property">name</span>: <span className="type">string</span>;<br/>
+                    &nbsp;&nbsp;<span className="property">degree</span>: <span className="type">string</span>;<br/>
+                    &nbsp;&nbsp;<span className="property">experience</span>: <span className="type">string</span>;<br/>
+                    &nbsp;&nbsp;<span className="property">skills</span>: <span className="type">string</span>[];<br/>
+                    &#125;<br/><br/>
+                    <span className="keyword">const</span> <span className="variable">neethesh</span>: <span className="type">Developer</span> = &#123;<br/>
+                    &nbsp;&nbsp;<span className="property">name</span>: <span className="string">"Neethesh N Gaitonde"</span>,<br/>
+                    &nbsp;&nbsp;<span className="property">degree</span>: <span className="string">"MSc Full Stack (CGPA 8.37)"</span>,<br/>
+                    &nbsp;&nbsp;<span className="property">experience</span>: <span className="string">"Full Stack Intern @ Xtin Capital"</span>,<br/>
+                    &nbsp;&nbsp;<span className="property">skills</span>: [<span className="string">"React"</span>, <span className="string">"TypeScript"</span>, <span className="string">"FastAPI"</span>, <span className="string">"Node"</span>]<br/>
+                    &#125;;
                   </code>
                 </pre>
-              </div>
-
-              <div className="floating-tech-badges">
-                <div className="tech-badge badge-1">
-                  <Code size={14} />
-                  <span>React & TS</span>
-                </div>
-                <div className="tech-badge badge-2">
-                  <Server size={14} />
-                  <span>Node & FastAPI</span>
-                </div>
-                <div className="tech-badge badge-3">
-                  <Database size={14} />
-                  <span>MongoDB & Supabase</span>
-                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-
-      {/* Embedded Sub-sections */}
-      <About />
-      <Skills />
-      <Project />
-      <Experience />
-      <Certifications />
-      <Contact />
     </div>
   );
 }

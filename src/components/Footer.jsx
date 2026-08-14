@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Code2, Github, Linkedin, Mail, ArrowUp } from "lucide-react";
+import { Github, Linkedin, Mail, ArrowUp } from "lucide-react";
 import "./Footer.css";
 
 function Footer() {
@@ -13,13 +13,11 @@ function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              <div className="logo-icon-box">
-                <Code2 size={18} />
-              </div>
+              <span className="logo-badge">NG</span>
               <span>Neethesh N Gaitonde</span>
             </Link>
             <p className="footer-bio">
-              Full Stack Software Developer & MSc Student at Jain University. Specializing in React.js, Node.js, Express.js, FastAPI, Python, TypeScript, MongoDB, and MySQL.
+              Full Stack Software Developer & MSc Student at Jain University. Building modern web applications in React.js, TypeScript, Node.js, Express, Python (FastAPI), MongoDB, and MySQL.
             </p>
           </div>
 
@@ -27,7 +25,7 @@ function Footer() {
             <h4 className="footer-heading">Navigation</h4>
             <ul className="footer-links">
               <li><Link to="/">Home</Link></li>
-              <li><Link to="/about">About Me</Link></li>
+              <li><Link to="/about">About</Link></li>
               <li><Link to="/skills">Skills & Tech</Link></li>
               <li><Link to="/project">Projects</Link></li>
               <li><Link to="/contact">Contact</Link></li>
@@ -45,7 +43,7 @@ function Footer() {
                 aria-label="GitHub Profile"
                 title="GitHub"
               >
-                <Github size={18} />
+                <Github size={16} />
               </a>
               <a
                 href="https://www.linkedin.com/in/neethesh-n-gaitonde-407b27265"
@@ -55,7 +53,7 @@ function Footer() {
                 aria-label="LinkedIn Profile"
                 title="LinkedIn"
               >
-                <Linkedin size={18} />
+                <Linkedin size={16} />
               </a>
               <a
                 href="mailto:neetheshneethesh660@gmail.com"
@@ -63,7 +61,7 @@ function Footer() {
                 aria-label="Send Email"
                 title="Email"
               >
-                <Mail size={18} />
+                <Mail size={16} />
               </a>
             </div>
           </div>
@@ -73,7 +71,7 @@ function Footer() {
           <p>© {new Date().getFullYear()} Neethesh N Gaitonde. All rights reserved.</p>
           <button className="scroll-top-btn" onClick={scrollToTop} aria-label="Scroll to top">
             <span>Back to top</span>
-            <ArrowUp size={16} />
+            <ArrowUp size={14} />
           </button>
         </div>
       </div>

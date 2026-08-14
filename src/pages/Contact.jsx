@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Phone, MapPin, Send, Github, Linkedin, CheckCircle2, MessageSquare } from "lucide-react";
+import { Mail, Phone, MapPin, Send, Github, Linkedin, CheckCircle, MessageSquare } from "lucide-react";
 import "./Contact.css";
 
 function Contact() {
@@ -20,10 +20,10 @@ function Contact() {
     <section className="contact-section">
       <div className="container">
         <div className="section-title-wrapper">
-          <span className="section-tag">Get In Touch</span>
-          <h2 className="section-title">Contact Me</h2>
+          <span className="section-tag">Contact</span>
+          <h2 className="section-title">Get In Touch</h2>
           <p className="section-subtitle">
-            Interested in full stack engineering opportunities, internships, or web development projects? Let's connect!
+            Interested in full stack engineering opportunities, internships, or web development projects? Let's talk!
           </p>
         </div>
 
@@ -31,15 +31,15 @@ function Contact() {
           {/* Contact Information */}
           <div className="contact-info-column">
             <div className="contact-info-card glass-card">
-              <h3 className="info-title">Let's build something extraordinary</h3>
+              <h3 className="info-title">Let's connect</h3>
               <p className="info-desc">
-                Feel free to reach out via email, phone, or LinkedIn. I am always open to discussing new software development opportunities.
+                Feel free to reach out via email, phone, or LinkedIn. I am always open to discussing new software development roles.
               </p>
 
               <div className="contact-methods">
                 <div className="contact-method-item">
                   <div className="method-icon-box">
-                    <Mail size={20} />
+                    <Mail size={18} />
                   </div>
                   <div>
                     <span className="method-label">Email</span>
@@ -51,7 +51,7 @@ function Contact() {
 
                 <div className="contact-method-item">
                   <div className="method-icon-box">
-                    <Phone size={20} />
+                    <Phone size={18} />
                   </div>
                   <div>
                     <span className="method-label">Phone</span>
@@ -63,7 +63,7 @@ function Contact() {
 
                 <div className="contact-method-item">
                   <div className="method-icon-box">
-                    <MapPin size={20} />
+                    <MapPin size={18} />
                   </div>
                   <div>
                     <span className="method-label">Location</span>
@@ -81,7 +81,7 @@ function Contact() {
                     rel="noreferrer"
                     className="btn btn-outline btn-social-contact"
                   >
-                    <Github size={18} />
+                    <Github size={16} />
                     <span>GitHub Profile</span>
                   </a>
                   <a
@@ -90,7 +90,7 @@ function Contact() {
                     rel="noreferrer"
                     className="btn btn-outline btn-social-contact"
                   >
-                    <Linkedin size={18} />
+                    <Linkedin size={16} />
                     <span>LinkedIn</span>
                   </a>
                 </div>
@@ -98,16 +98,16 @@ function Contact() {
             </div>
           </div>
 
-          {/* Contact Form */}
+          {/* Form */}
           <div className="contact-form-column">
             <div className="contact-form-card glass-card">
               {submitted ? (
                 <div className="success-banner">
                   <div className="success-icon">
-                    <CheckCircle2 size={48} />
+                    <CheckCircle size={40} />
                   </div>
-                  <h3>Message Sent Successfully!</h3>
-                  <p>Thank you for reaching out, {name}. I will get back to you as soon as possible.</p>
+                  <h3>Message Sent</h3>
+                  <p>Thank you for reaching out, {name}. I will reply shortly.</p>
                   <button
                     className="btn btn-outline"
                     onClick={() => {
@@ -123,7 +123,7 @@ function Contact() {
               ) : (
                 <form onSubmit={handleSubmit} className="contact-form">
                   <h3 className="form-title">
-                    <MessageSquare size={20} className="form-title-icon" />
+                    <MessageSquare size={18} className="form-title-icon" />
                     <span>Send a Message</span>
                   </h3>
 
@@ -165,7 +165,7 @@ function Contact() {
 
                   <button type="submit" className="btn btn-primary submit-btn">
                     <span>Send Message</span>
-                    <Send size={18} />
+                    <Send size={16} />
                   </button>
                 </form>
               )}

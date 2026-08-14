@@ -7,43 +7,43 @@ function Project() {
       title: "QuickMart",
       subtitle: "Full Stack E-Commerce Platform",
       description:
-        "Developed QuickMart, a full-stack e-commerce platform that addresses real-world retail challenges by enabling local businesses to efficiently manage products, inventory, and customer orders while providing customers with a seamless online shopping experience.",
+        "An e-commerce application engineered to help local businesses manage product catalogs, inventory, and customer orders. Built with secure user authentication, shopping cart, order workflow, and admin control panel.",
       technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Vite", "JWT"],
       github: "https://github.com/neetheshngaithonde-sys",
       live: "#",
       highlights: [
-        "Secure User Authentication & JWT",
-        "Shopping Cart & Order Management System",
-        "Admin Dashboard for Product & Inventory Control",
-        "REST API Integration with MongoDB Schema"
+        "User Auth & JWT Session Tokens",
+        "Cart Workflow & Order Management",
+        "Admin Dashboard & Inventory Control",
+        "REST API Architecture with MongoDB"
       ]
     },
     {
       title: "Job Portal",
-      subtitle: "Employment & Recruitment Platform",
+      subtitle: "Recruitment & Employment Manager",
       description:
-        "A web application for managing job listings and applications. Enables recruiters to post listings and applicants to submit candidate details efficiently.",
+        "A recruitment platform for posting employment listings and tracking candidate applications efficiently.",
       technologies: ["HTML", "CSS", "JavaScript", "Node.js", "MySQL"],
       github: "https://github.com/neetheshngaithonde-sys",
       live: "#",
       highlights: [
-        "Recruiter Job Posting & Candidate Applications",
-        "Relational Database Schema Design in MySQL",
-        "Responsive Client Interface with Express Backend"
+        "Recruiter Job Posting & Filtering",
+        "Relational Database Design in MySQL",
+        "Express Backend & REST Services"
       ]
     },
     {
       title: "My Portfolio",
-      subtitle: "Modern Developer Portfolio",
+      subtitle: "Personal Software Developer Website",
       description:
-        "A responsive personal portfolio website showcasing my full-stack projects, Xtin Capital internship experience, MSc education at Jain University, and technical certifications.",
+        "A modern, responsive personal developer portfolio built with React and Vite showcasing projects, internship experience, skills, and academic background.",
       technologies: ["React.js", "Vite", "Vanilla CSS", "JavaScript"],
       github: "https://github.com/neetheshngaithonde-sys/my-protfolio",
       live: "https://my-protfolio-chi-three.vercel.app",
       highlights: [
-        "Glassmorphism Dark Theme UI",
-        "Fluid Responsiveness for Mobile, Tablet & Desktop",
-        "Multi-Page Routing & Seamless Section Navigation"
+        "Minimalist Dark Mode Design",
+        "Responsive Layout across Desktop & Mobile",
+        "Multi-page Routing & Smooth Scrolling"
       ]
     },
   ];
@@ -52,10 +52,10 @@ function Project() {
     <section className="projects-section">
       <div className="container">
         <div className="section-title-wrapper">
-          <span className="section-tag">Portfolio Showcase</span>
-          <h2 className="section-title">Featured Projects</h2>
+          <span className="section-tag">Featured Work</span>
+          <h2 className="section-title">Projects</h2>
           <p className="section-subtitle">
-            Full-stack web applications engineered to solve real-world problems with scalable architectures.
+            Web applications built during internships, academic coursework, and personal development.
           </p>
         </div>
 
@@ -64,7 +64,7 @@ function Project() {
             <div key={idx} className="project-card glass-card">
               <div className="project-card-header">
                 <div className="project-folder-icon">
-                  <FolderGit2 size={24} />
+                  <FolderGit2 size={20} />
                 </div>
                 <div className="project-links">
                   {project.github && (
@@ -74,9 +74,9 @@ function Project() {
                       rel="noreferrer"
                       className="project-link-btn"
                       aria-label="GitHub Repository"
-                      title="View GitHub Code"
+                      title="GitHub Code"
                     >
-                      <Github size={18} />
+                      <Github size={16} />
                     </a>
                   )}
                   {project.live && project.live !== "#" && (
@@ -86,9 +86,9 @@ function Project() {
                       rel="noreferrer"
                       className="project-link-btn highlight"
                       aria-label="Live Demo"
-                      title="View Live Site"
+                      title="Live Demo"
                     >
-                      <ExternalLink size={18} />
+                      <ExternalLink size={16} />
                     </a>
                   )}
                 </div>

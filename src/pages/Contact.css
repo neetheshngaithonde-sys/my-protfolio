@@ -1,11 +1,11 @@
 .contact-section {
-  padding: 5rem 0;
+  padding: 4.5rem 0;
 }
 
 .contact-layout-grid {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
-  gap: 2.5rem;
+  gap: 2rem;
   align-items: start;
 }
 
@@ -16,39 +16,39 @@
 }
 
 .info-title {
-  font-size: 1.6rem;
-  font-weight: 800;
-  color: var(--text-main);
-  margin-bottom: 0.75rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
 }
 
 .info-desc {
-  color: var(--text-muted);
-  font-size: 0.975rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
   line-height: 1.6;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
 }
 
 .contact-methods {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  margin-bottom: 2.5rem;
+  gap: 1.15rem;
+  margin-bottom: 2rem;
 }
 
 .contact-method-item {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.85rem;
 }
 
 .method-icon-box {
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   border-radius: var(--radius-sm);
-  background: rgba(6, 182, 212, 0.1);
-  border: 1px solid rgba(6, 182, 212, 0.2);
-  color: var(--accent-cyan);
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  color: var(--accent-blue);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -56,112 +56,111 @@
 
 .method-label {
   display: block;
-  font-size: 0.8rem;
-  color: var(--text-subtle);
+  font-size: 0.775rem;
+  color: var(--text-muted);
   font-weight: 500;
 }
 
 .method-value {
-  color: var(--text-main);
+  color: var(--text-primary);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.925rem;
   text-decoration: none;
   transition: var(--transition);
 }
 
 a.method-value:hover {
-  color: var(--accent-cyan);
+  color: var(--accent-blue);
 }
 
 .social-connect-box {
   margin-top: auto;
-  padding-top: 1.5rem;
+  padding-top: 1.25rem;
   border-top: 1px solid var(--border-color);
 }
 
 .social-heading {
-  font-size: 0.95rem;
-  color: var(--text-main);
-  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  margin-bottom: 0.85rem;
 }
 
 .social-row-btns {
   display: flex;
-  gap: 0.75rem;
+  gap: 0.65rem;
   flex-wrap: wrap;
 }
 
 .btn-social-contact {
-  padding: 0.6rem 1rem;
-  font-size: 0.875rem;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.825rem;
 }
 
 /* Contact Form Styling */
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1.15rem;
 }
 
 .form-title {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 1.35rem;
+  gap: 0.4rem;
+  font-size: 1.2rem;
   font-weight: 700;
-  color: var(--text-main);
-  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
 }
 
 .form-title-icon {
-  color: var(--accent-cyan);
+  color: var(--accent-blue);
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
+  gap: 0.35rem;
 }
 
 .form-group label {
-  font-size: 0.875rem;
+  font-size: 0.85rem;
   font-weight: 600;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 .form-group input,
 .form-group textarea {
   width: 100%;
-  padding: 0.85rem 1rem;
-  background: rgba(11, 15, 25, 0.7);
+  padding: 0.75rem 0.85rem;
+  background: rgba(11, 14, 20, 0.7);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-sm);
-  color: var(--text-main);
+  color: var(--text-primary);
   font-family: var(--font-sans);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   transition: var(--transition);
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 12px rgba(6, 182, 212, 0.2);
-  background: rgba(11, 15, 25, 0.9);
+  border-color: var(--accent-blue);
+  background: rgba(11, 14, 20, 0.95);
 }
 
 .submit-btn {
-  margin-top: 0.5rem;
+  margin-top: 0.25rem;
   width: 100%;
 }
 
 .success-banner {
   text-align: center;
-  padding: 2.5rem 1.5rem;
+  padding: 2rem 1rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  gap: 0.85rem;
 }
 
 .success-icon {
@@ -169,13 +168,13 @@ a.method-value:hover {
 }
 
 .success-banner h3 {
-  font-size: 1.35rem;
-  color: var(--text-main);
+  font-size: 1.25rem;
+  color: var(--text-primary);
 }
 
 .success-banner p {
-  color: var(--text-muted);
-  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
 }
 
 @media (max-width: 992px) {
